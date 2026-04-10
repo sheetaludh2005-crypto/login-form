@@ -1,0 +1,73 @@
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f7f6;
+}
+
+.form-box {
+  width: 380px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.button-box {
+  display: flex;
+  background: #e7eaf3;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.active {
+  background: #004aad;
+  color: white;
+  border-radius: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #004aad;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.forgot-pw {
+  display: block;
+  font-size: 12px;
+  text-align: left;
+  color: #004aad;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.switch-text span {
+  color: #004aad;
+  cursor: pointer;
+  font-weight: bold;
+}
